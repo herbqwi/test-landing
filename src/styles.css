@@ -18,6 +18,27 @@ code {
     source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
 }
 
+/* Lindy-specific styles */
+.lindy-gradient {
+  background: linear-gradient(to bottom, #FFFBEB, #FFFFFF);
+}
+
+.lindy-blue {
+  background-color: #3B82F6;
+}
+
+.lindy-pink {
+  background-color: #FBCFE8;
+}
+
+.lindy-yellow {
+  background-color: #FEF3C7;
+}
+
+.lindy-gray {
+  background-color: #F3F4F6;
+}
+
 :root {
   --background: oklch(1 0 0);
   --foreground: oklch(0.141 0.005 285.823);
